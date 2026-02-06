@@ -1,0 +1,3 @@
+# Enforce Unix-style line endings (LF) for all files
+# This ensures your Windows code works on her Mac and on Linux servers
+* text=auto eol=lf
